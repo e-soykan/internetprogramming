@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>
+      Join a course
+    </title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/courses.js">
+    </script>
+    <script defer src="js/common.js">
+    </script>
+    <script defer src="js/form.js">
+    </script>
+  </head>
+  <body>
+    <nav id="navigation" class="sidebar" aria-label="Main navigation">
+    </nav>
+    <main class="main">
+      <header class="topbar">
+        <span>
+          Explore /
+          <strong>
+            Join a course
+          </strong>
+        </span>
+      </header>
+      <section class="form-layout">
+        <div>
+          <p class="eyebrow">
+            YOUR NEXT STEP
+          </p>
+          <h1>
+            Make room for
+            <br>
+            <em>
+              something new.
+            </em>
+          </h1>
+          <p class="lead">
+            Choose a course and start your learning journey. Your progress will be saved in this browser.
+          </p>
+          <div class="info-box">
+            <strong>
+              Just a demo
+            </strong>
+            <p>
+              No account, payment or official enrollment is created. Information stays in this browser.
+            </p>
+          </div>
+        </div>
+        <div class="form-card">
+          <div id="success" hidden>
+          </div>
+          <form id="join-form" novalidate>
+            <h2>
+              Join a course
+            </h2>
+            <p class="muted">
+              Tell us a little about yourself.
+            </p>
+            <label>
+              Full name
+              <input id="name" autocomplete="name" required>
+            </label>
+            <label>
+              Email address
+              <input id="email" type="email" autocomplete="email" required>
+            </label>
+            <label>
+              Choose a course
+              <select id="course" required>
+                <option value="">
+                  Select a course
+                </option>
+              </select>
+            </label>
+            <label>
+              Education level
+              <select id="education" required>
+                <option value="">
+                  Select your level
+                </option>
+                <option>
+                  High school
+                </option>
+                <option>
+                  Undergraduate
+                </option>
+                <option>
+                  Graduate
+                </option>
+                <option>
+                  Other
+                </option>
+              </select>
+            </label>
+            <label>
+              Note
+              <span class="muted">
+                (optional)
+              </span>
+              <textarea id="note" rows="3">
+              </textarea>
+            </label>
+            <p id="error" class="error" role="alert">
+            </p>
+            <button class="button primary" type="submit">
+              Join course
+            </button>
+          </form>
+        </div>
+      </section>
+      <footer class="page-footer">
+        Demo learning platform · CEN227
+      </footer>
+    </main>
+  </body>
+</html>

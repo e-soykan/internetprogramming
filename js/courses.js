@@ -1,0 +1,203 @@
+// Course data is shared by all four pages.
+const categories = ['Software Development', 'Artificial Intelligence', 'Cyber Security', 'Data Science', 'Web Development', 'Graphic Design', 'Digital Marketing', 'Business & Entrepreneurship', 'Personal Development'];
+// Each course has named fields so new courses are easy to add.
+const courseSeeds = [
+    {
+        id: 101,
+        title: "Python Foundations",
+        instructor: "Maya Chen",
+        categoryIndex: 0,
+        duration: 18,
+        level: "Beginner",
+        price: 0,
+        rating: 4.8,
+        reviewCount: 1240,
+        studentCount: 18500,
+        icon: "🐍"
+    },
+    {
+        id: 102,
+        title: "Modern JavaScript",
+        instructor: "Alex Morgan",
+        categoryIndex: 4,
+        duration: 24,
+        level: "Intermediate",
+        price: 49,
+        rating: 4.9,
+        reviewCount: 986,
+        studentCount: 14200,
+        icon: "✦"
+    },
+    {
+        id: 103,
+        title: "Machine Learning Essentials",
+        instructor: "Priya Shah",
+        categoryIndex: 1,
+        duration: 30,
+        level: "Intermediate",
+        price: 69,
+        rating: 4.8,
+        reviewCount: 820,
+        studentCount: 10900,
+        icon: "✳"
+    },
+    {
+        id: 104,
+        title: "Cyber Security Fundamentals",
+        instructor: "Daniel Brooks",
+        categoryIndex: 2,
+        duration: 16,
+        level: "Beginner",
+        price: 0,
+        rating: 4.7,
+        reviewCount: 645,
+        studentCount: 9800,
+        icon: "⌁"
+    },
+    {
+        id: 105,
+        title: "Data Analysis with Python",
+        instructor: "Sofia Garcia",
+        categoryIndex: 3,
+        duration: 22,
+        level: "Intermediate",
+        price: 39,
+        rating: 4.8,
+        reviewCount: 740,
+        studentCount: 11400,
+        icon: "◈"
+    },
+    {
+        id: 106,
+        title: "Visual Design Principles",
+        instructor: "Emma Wilson",
+        categoryIndex: 5,
+        duration: 14,
+        level: "Beginner",
+        price: 29,
+        rating: 4.7,
+        reviewCount: 502,
+        studentCount: 7300,
+        icon: "◉"
+    },
+    {
+        id: 107,
+        title: "Digital Marketing Strategy",
+        instructor: "Noah Taylor",
+        categoryIndex: 6,
+        duration: 12,
+        level: "Beginner",
+        price: 0,
+        rating: 4.6,
+        reviewCount: 423,
+        studentCount: 6800,
+        icon: "↗"
+    },
+    {
+        id: 108,
+        title: "Build Your First Business",
+        instructor: "Olivia Martin",
+        categoryIndex: 7,
+        duration: 20,
+        level: "Beginner",
+        price: 45,
+        rating: 4.8,
+        reviewCount: 368,
+        studentCount: 5400,
+        icon: "◫"
+    },
+    {
+        id: 109,
+        title: "Focus and Productivity",
+        instructor: "Liam Patel",
+        categoryIndex: 8,
+        duration: 8,
+        level: "Beginner",
+        price: 0,
+        rating: 4.7,
+        reviewCount: 312,
+        studentCount: 4900,
+        icon: "✺"
+    },
+    {
+        id: 110,
+        title: "Advanced CSS Layouts",
+        instructor: "Ava Thompson",
+        categoryIndex: 4,
+        duration: 15,
+        level: "Advanced",
+        price: 39,
+        rating: 4.9,
+        reviewCount: 456,
+        studentCount: 6200,
+        icon: "▧"
+    },
+    {
+        id: 111,
+        title: "Deep Learning in Practice",
+        instructor: "Ethan Kim",
+        categoryIndex: 1,
+        duration: 32,
+        level: "Advanced",
+        price: 79,
+        rating: 4.8,
+        reviewCount: 284,
+        studentCount: 4100,
+        icon: "✹"
+    },
+    {
+        id: 112,
+        title: "Ethical Hacking Workshop",
+        instructor: "Isabella Reed",
+        categoryIndex: 2,
+        duration: 26,
+        level: "Advanced",
+        price: 59,
+        rating: 4.7,
+        reviewCount: 306,
+        studentCount: 4600,
+        icon: "⌘"
+    },
+    {
+        id: 113,
+        title: "SQL for Data Exploration",
+        instructor: "Lucas Silva",
+        categoryIndex: 3,
+        duration: 10,
+        level: "Beginner",
+        price: 0,
+        rating: 4.6,
+        reviewCount: 390,
+        studentCount: 5700,
+        icon: "▤"
+    },
+    {
+        id: 114,
+        title: "Creative Problem Solving",
+        instructor: "Zoe Carter",
+        categoryIndex: 8,
+        duration: 9,
+        level: "Intermediate",
+        price: 25,
+        rating: 4.8,
+        reviewCount: 198,
+        studentCount: 3200,
+        icon: "✧"
+    },
+    {
+        id: 115,
+        title: "Building Better Software",
+        instructor: "Oliver Brown",
+        categoryIndex: 0,
+        duration: 21,
+        level: "Intermediate",
+        price: 49,
+        rating: 4.7,
+        reviewCount: 225,
+        studentCount: 3800,
+        icon: "◇"
+    }
+];
+const courses = courseSeeds.map(function (s, i) {
+    return { id: s.id, title: s.title, instructor: s.instructor, category: categories[s.categoryIndex], duration: s.duration, level: s.level, price: s.price, rating: s.rating, reviewCount: s.reviewCount, studentCount: s.studentCount, icon: s.icon, featured: i < 3, isNew: i >= 12, language: 'English', updatedDate: 'October 2026', description: 'Build practical skills in ' + s.title.toLowerCase() + ' through clear lessons and hands-on exercises.', instructorBio: s.instructor + ' is an experienced educator who helps learners turn ideas into practical skills.', learningGoals: ['Understand the essential concepts', 'Apply your knowledge through practical exercises', 'Build confidence with a structured learning plan'], requirements: ['A willingness to learn', 'A computer with internet access'], modules: [{ title: 'Getting started', lessons: ['Welcome to the course', 'Setting your goals', 'Key concepts'] }, { title: 'Building foundations', lessons: ['Core principles', 'Practical examples', 'Knowledge check'] }, { title: 'Putting it into practice', lessons: ['Guided exercise', 'Common challenges', 'Your next steps'] }] };
+});

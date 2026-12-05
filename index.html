@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>
+      Discover courses
+    </title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/courses.js">
+    </script>
+    <script defer src="js/common.js">
+    </script>
+    <script defer src="js/main.js">
+    </script>
+  </head>
+  <body>
+    <nav id="navigation" class="sidebar" aria-label="Main navigation">
+    </nav>
+    <main class="main">
+      <header class="topbar">
+        <span>
+          Explore /
+          <strong>
+            Discover
+          </strong>
+        </span>
+        <span class="top-tag">
+          Your learning space ✳
+        </span>
+      </header>
+      <section class="hero">
+        <div>
+          <p class="hero-kicker">
+            MAKE SPACE FOR GROWTH
+          </p>
+          <h1>
+            Discover your
+            <br>
+            <em>
+              next skill.
+            </em>
+          </h1>
+          <p>
+            Explore expert-led courses, develop your skills and take the next step in your learning journey.
+          </p>
+          <a class="button light" href="#all-courses">
+            Explore courses
+          </a>
+          <div class="hero-stats">
+            <span>
+              <strong>
+                15
+              </strong>
+              curated courses
+            </span>
+            <span>
+              <strong>
+                100k+
+              </strong>
+              learners
+            </span>
+            <span>
+              <strong>
+                15
+              </strong>
+              instructors
+            </span>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <img src="assets/images/detective-hero.png" alt="">
+          <small>
+            EXPLORE
+            <br>
+            LEARN
+          </small>
+        </div>
+      </section>
+      <section>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">
+              EXPLORE BY INTEREST
+            </p>
+            <h2>
+              What will you learn next?
+            </h2>
+          </div>
+          <p>
+            Find a subject that sparks your curiosity.
+          </p>
+        </div>
+        <div id="categories" class="categories">
+        </div>
+      </section>
+      <section id="featured">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">
+              HANDPICKED FOR YOU
+            </p>
+            <h2>
+              Featured courses
+            </h2>
+          </div>
+          <p>
+            A little inspiration to get you started.
+          </p>
+        </div>
+        <div id="featured-list" class="cards">
+        </div>
+      </section>
+      <section>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">
+              LOVED BY LEARNERS
+            </p>
+            <h2>
+              Popular courses
+            </h2>
+          </div>
+        </div>
+        <div id="popular-list" class="cards">
+        </div>
+      </section>
+      <section>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">
+              FRESH PERSPECTIVES
+            </p>
+            <h2>
+              New courses
+            </h2>
+          </div>
+        </div>
+        <div id="new-list" class="cards">
+        </div>
+      </section>
+      <section id="all-courses">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">
+              THE COURSE LIBRARY
+            </p>
+            <h2>
+              Explore all courses
+            </h2>
+          </div>
+          <p>
+            Find something worth learning.
+          </p>
+        </div>
+        <div class="filters">
+          <label>
+            Search
+            <input id="search" type="search" placeholder="Course, instructor or category">
+          </label>
+          <label>
+            Category
+            <select id="category">
+              <option value="">
+                All categories
+              </option>
+            </select>
+          </label>
+          <label>
+            Level
+            <select id="level">
+              <option value="">
+                All levels
+              </option>
+              <option>
+                Beginner
+              </option>
+              <option>
+                Intermediate
+              </option>
+              <option>
+                Advanced
+              </option>
+            </select>
+          </label>
+          <label>
+            Price
+            <select id="price">
+              <option value="">
+                All prices
+              </option>
+              <option value="free">
+                Free
+              </option>
+              <option value="paid">
+                Paid
+              </option>
+            </select>
+          </label>
+          <label>
+            Duration
+            <select id="duration">
+              <option value="">
+                Any duration
+              </option>
+              <option value="short">
+                Under 15 hours
+              </option>
+              <option value="medium">
+                15–25 hours
+              </option>
+              <option value="long">
+                Over 25 hours
+              </option>
+            </select>
+          </label>
+          <label>
+            Sort by
+            <select id="sort">
+              <option value="default">
+                Recommended
+              </option>
+              <option value="rating">
+                Top rated
+              </option>
+              <option value="popular">
+                Most popular
+              </option>
+            </select>
+          </label>
+          <button id="clear" class="button outline" type="button">
+            Clear filters
+          </button>
+        </div>
+        <p id="results" class="muted" aria-live="polite">
+        </p>
+        <div id="all-list" class="cards">
+        </div>
+      </section>
+      <section id="my-courses">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">
+              YOUR LEARNING JOURNEY
+            </p>
+            <h2>
+              My courses
+            </h2>
+          </div>
+        </div>
+        <div id="my-list" class="cards">
+        </div>
+      </section>
+      <section id="favorites">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">
+              SAVED FOR LATER
+            </p>
+            <h2>
+              Your favorites
+            </h2>
+          </div>
+        </div>
+        <div id="favorites-list" class="cards">
+        </div>
+      </section>
+      <section id="recent-section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">
+              PICK UP WHERE YOU LEFT OFF
+            </p>
+            <h2>
+              Recently viewed
+            </h2>
+          </div>
+        </div>
+        <div id="recent-list" class="cards">
+        </div>
+      </section>
+      <section>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">
+              LEARNER STORIES · DEMO
+            </p>
+            <h2>
+              Learning looks good on you.
+            </h2>
+          </div>
+        </div>
+        <div class="testimonials">
+          <blockquote>
+            “The lessons made a new topic feel approachable and practical.”
+            <footer>
+              ★★★★★ · Alex, Python Foundations
+            </footer>
+          </blockquote>
+          <blockquote>
+            “I loved being able to learn at my own pace.”
+            <footer>
+              ★★★★★ · Jamie, Visual Design Principles
+            </footer>
+          </blockquote>
+          <blockquote>
+            “Clear examples helped me put the concepts into practice.”
+            <footer>
+              ★★★★★ · Sam, Modern JavaScript
+            </footer>
+          </blockquote>
+        </div>
+      </section>
+      <section class="faq">
+        <div>
+          <p class="eyebrow">
+            A LITTLE HELP
+          </p>
+          <h2>
+            Frequently asked questions
+          </h2>
+        </div>
+        <div id="faq-list">
+        </div>
+      </section>
+      <footer class="page-footer">
+        <span>
+          Demo learning platform · CEN227
+        </span>
+      </footer>
+    </main>
+  </body>
+</html>
