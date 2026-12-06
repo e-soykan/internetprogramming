@@ -13,7 +13,8 @@ const courseSeeds = [
         rating: 4.8,
         reviewCount: 1240,
         studentCount: 18500,
-        icon: "🐍"
+        icon: "🐍",
+        image: "assets/images/course-101.png"
     },
     {
         id: 102,
@@ -26,7 +27,8 @@ const courseSeeds = [
         rating: 4.9,
         reviewCount: 986,
         studentCount: 14200,
-        icon: "✦"
+        icon: "✦",
+        image: "assets/images/course-102.png"
     },
     {
         id: 103,
@@ -39,7 +41,8 @@ const courseSeeds = [
         rating: 4.8,
         reviewCount: 820,
         studentCount: 10900,
-        icon: "✳"
+        icon: "✳",
+        image: "assets/images/course-103.png"
     },
     {
         id: 104,
@@ -52,7 +55,8 @@ const courseSeeds = [
         rating: 4.7,
         reviewCount: 645,
         studentCount: 9800,
-        icon: "⌁"
+        icon: "⌁",
+        image: "assets/images/course-104.png"
     },
     {
         id: 105,
@@ -65,7 +69,8 @@ const courseSeeds = [
         rating: 4.8,
         reviewCount: 740,
         studentCount: 11400,
-        icon: "◈"
+        icon: "◈",
+        image: "assets/images/course-105.png"
     },
     {
         id: 106,
@@ -78,7 +83,8 @@ const courseSeeds = [
         rating: 4.7,
         reviewCount: 502,
         studentCount: 7300,
-        icon: "◉"
+        icon: "◉",
+        image: "assets/images/course-106.png"
     },
     {
         id: 107,
@@ -91,7 +97,8 @@ const courseSeeds = [
         rating: 4.6,
         reviewCount: 423,
         studentCount: 6800,
-        icon: "↗"
+        icon: "↗",
+        image: "assets/images/course-107.png"
     },
     {
         id: 108,
@@ -104,7 +111,8 @@ const courseSeeds = [
         rating: 4.8,
         reviewCount: 368,
         studentCount: 5400,
-        icon: "◫"
+        icon: "◫",
+        image: "assets/images/course-108.png"
     },
     {
         id: 109,
@@ -117,7 +125,8 @@ const courseSeeds = [
         rating: 4.7,
         reviewCount: 312,
         studentCount: 4900,
-        icon: "✺"
+        icon: "✺",
+        image: "assets/images/course-109.png"
     },
     {
         id: 110,
@@ -130,7 +139,8 @@ const courseSeeds = [
         rating: 4.9,
         reviewCount: 456,
         studentCount: 6200,
-        icon: "▧"
+        icon: "▧",
+        image: "assets/images/course-110.png"
     },
     {
         id: 111,
@@ -143,7 +153,8 @@ const courseSeeds = [
         rating: 4.8,
         reviewCount: 284,
         studentCount: 4100,
-        icon: "✹"
+        icon: "✹",
+        image: "assets/images/course-111.png"
     },
     {
         id: 112,
@@ -156,7 +167,8 @@ const courseSeeds = [
         rating: 4.7,
         reviewCount: 306,
         studentCount: 4600,
-        icon: "⌘"
+        icon: "⌘",
+        image: "assets/images/course-112.png"
     },
     {
         id: 113,
@@ -169,7 +181,8 @@ const courseSeeds = [
         rating: 4.6,
         reviewCount: 390,
         studentCount: 5700,
-        icon: "▤"
+        icon: "▤",
+        image: "assets/images/course-113.png"
     },
     {
         id: 114,
@@ -182,7 +195,8 @@ const courseSeeds = [
         rating: 4.8,
         reviewCount: 198,
         studentCount: 3200,
-        icon: "✧"
+        icon: "✧",
+        image: "assets/images/course-114.png"
     },
     {
         id: 115,
@@ -195,9 +209,10 @@ const courseSeeds = [
         rating: 4.7,
         reviewCount: 225,
         studentCount: 3800,
-        icon: "◇"
+        icon: "◇",
+        image: "assets/images/course-115.png"
     }
 ];
 const courses = courseSeeds.map(function (s, i) {
-    return { id: s.id, title: s.title, instructor: s.instructor, category: categories[s.categoryIndex], duration: s.duration, level: s.level, price: s.price, rating: s.rating, reviewCount: s.reviewCount, studentCount: s.studentCount, icon: s.icon, featured: i < 3, isNew: i >= 12, language: 'English', updatedDate: 'October 2026', description: 'Build practical skills in ' + s.title.toLowerCase() + ' through clear lessons and hands-on exercises.', instructorBio: s.instructor + ' is an experienced educator who helps learners turn ideas into practical skills.', learningGoals: ['Understand the essential concepts', 'Apply your knowledge through practical exercises', 'Build confidence with a structured learning plan'], requirements: ['A willingness to learn', 'A computer with internet access'], modules: [{ title: 'Getting started', lessons: ['Welcome to the course', 'Setting your goals', 'Key concepts'] }, { title: 'Building foundations', lessons: ['Core principles', 'Practical examples', 'Knowledge check'] }, { title: 'Putting it into practice', lessons: ['Guided exercise', 'Common challenges', 'Your next steps'] }] };
+    return { id: s.id, title: s.title, instructor: s.instructor, category: categories[s.categoryIndex], duration: s.duration, level: s.level, price: s.price, rating: s.rating, reviewCount: s.reviewCount, studentCount: s.studentCount, icon: s.icon,image: s.image, featured: i < 3, isNew: i >= 12, language: 'English', updatedDate: 'October 2026', description: 'Build practical skills in ' + s.title.toLowerCase() + ' through clear lessons and hands-on exercises.', instructorBio: s.instructor + ' is an experienced educator who helps learners turn ideas into practical skills.', learningGoals: ['Understand the essential concepts', 'Apply your knowledge through practical exercises', 'Build confidence with a structured learning plan'], requirements: ['A willingness to learn', 'A computer with internet access'], modules: [{ title: 'Getting started', lessons: ['Welcome to the course', 'Setting your goals', 'Key concepts'] }, { title: 'Building foundations', lessons: ['Core principles', 'Practical examples', 'Knowledge check'] }, { title: 'Putting it into practice', lessons: ['Guided exercise', 'Common challenges', 'Your next steps'] }] };
 });
