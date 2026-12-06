@@ -1,9 +1,9 @@
 :root {
-  --navy:#16192f;
-  --purple:#6c50dc;
-  --turquoise:#b8f1df;
+  --yan:#53252d;
+  --purple:#713f49;
+  --turquoise:#e6e6fa;
   --bg:#f6f7fb;
-  --ink:#23253a;
+  --ink:#352827;
   --muted:#787c90;
   --line:#e9eaf1;
   --white:#fff
@@ -40,7 +40,7 @@ button {
 }
 
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible {
-  outline:3px solid #a795ff;
+  outline:3px solid #53252d;
   outline-offset:3px
 }
 
@@ -78,7 +78,7 @@ section {
   position:fixed;
   inset:0 auto 0 0;
   width:225px;
-  background:var(--navy);
+  background:var(--yan);
   padding:28px 16px;
   color:#a8abc0;
   display:flex;
@@ -95,7 +95,7 @@ section {
 }
 
 .sidebar a:hover,.sidebar a.active {
-  background:#30304c;
+  background:#8c5b66;
   color:white
 }
 
@@ -156,7 +156,7 @@ section {
 }
 
 .hero {
-  background:#dcd6fb;
+  background:#ccaeb9;
   border-radius:20px;
   min-height:410px;
   padding:55px 6%;
@@ -247,7 +247,7 @@ section {
 }
 
 .button.light {
-  background:var(--navy);
+  background:var(--yan);
   color:white
 }
 
@@ -379,7 +379,8 @@ section {
   position:absolute;
   bottom:14px;
   left:16px;
-  background:#ffffffb8;
+  background:#ffffffee;
+  color:var(--ink);
   border-radius:30px;
   padding:5px 10px;
   font-size:.65rem;
@@ -894,4 +895,27 @@ td:first-child {
   }
 
 }
+select,
+select::picker(select) {
+  appearance:base-select;
+}
 
+select option:hover,
+select option:focus {
+  background:#c6a3ab;
+  color:white;
+}
+
+select option:checked {
+  background:transparent;
+  color:inherit;
+}
+
+select option:checked:hover {
+  background:#c6a3ab;
+  color:white;
+}
+
+select option::checkmark {
+  display:none;
+}
